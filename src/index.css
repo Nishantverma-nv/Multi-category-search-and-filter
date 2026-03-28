@@ -1,0 +1,73 @@
+@tailwind utilities;
+@import "tailwindcss";
+
+/* Fade animation */
+.fade-in {
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Floating cards */
+.float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.glow {
+  box-shadow: 0 0 25px rgba(236, 72, 153, 0.3);
+}
+
+.premium-search {
+  display: flex;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  padding: 10px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  width: 100%;
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.2);
+}
+
+.premium-search input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  padding: 0 10px;
+  font-size: 16px;
+}
+
+.premium-search button {
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.premium-search button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ec4899;
+}
